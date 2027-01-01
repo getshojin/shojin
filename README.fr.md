@@ -12,8 +12,8 @@ Shōjin est une bêta. Des erreurs sur les chiffres sont possibles, et je veux s
 
 - Il lit la mémoire de Street Fighter 6 depuis un programme à part, en lecture seule, pendant que tu joues en classé, en casual ou au Battle Hub.
 - Après chaque set, il dit où sont partis tes PV, cause par cause, comparé à ton habitude sur le même personnage.
-- Après une session, il ne nomme une cause que si elle sort vraiment de ton habitude. Sinon il le dit.
-- Il range tes okizeme, tes relevées et tes punitions, avec des exemples que tu retrouves dans le match.
+- Après une session, il dit ce qui t'a coûté le plus, puis ce qui sort de ton habitude. Si rien n'en sort, il le dit.
+- Il montre, cause par cause, les PV que tu perds et ceux que tu infliges, tes relevées et tes punitions, avec des exemples que tu retrouves dans le match.
 - Il garde tes notes par matchup et te les montre pendant le set.
 
 ![La session en bref : la plus grosse perte en PV, les sets, les matchs, le MR et les rounds](img/session-fr.webp)
@@ -36,7 +36,7 @@ L'installeur montre cet avertissement en entier, et Shōjin te redemande de l'ac
 1. Télécharge `Shojin-Setup-<version>.exe` depuis la [dernière version](https://github.com/getshojin/shojin/releases/latest).
 2. Ton navigateur peut dire que le fichier n'est pas souvent téléchargé : garde-le. Windows affiche ensuite « Windows a protégé votre ordinateur » : clique sur « Informations complémentaires », puis sur « Exécuter quand même ». L'installeur n'est pas encore signé, c'est pour ça que Windows demande.
 3. Lis l'avertissement sur le risque pour ton compte, puis accepte-le. Shōjin le redemande à sa première ouverture, et tu tapes OUI.
-4. Tape ton pseudo CFN exactement comme dans le jeu. Tu pourras le changer plus tard en bas de chaque page.
+4. Tape ton pseudo CFN exactement comme dans le jeu. Tu pourras le changer plus tard dans Réglages, l'engrenage en haut à droite.
 5. Ouvre Shōjin avant de jouer. Il ne se lance jamais avec Windows. Ensuite, joue comme d'habitude.
 
 Après ça, Shōjin se met à jour tout seul quand tu l'ouvres.
@@ -48,7 +48,7 @@ Après ça, Shōjin se met à jour tout seul quand tu l'ouvres.
 - Il n'y a pas de verdict au début. Shōjin apprend ton habitude avec un personnage sur tes 40 premiers matchs, et en attendant il montre ce qui t'a coûté le plus, sans le juger.
 - Après une mise à jour du jeu, fais dix secondes de training avant ton premier match et Shōjin retrouve ses repères tout seul. Les punitions restent cachées pour les matchs joués sur la nouvelle version jusqu'à une mise à jour de Shōjin.
 - Un match prend environ 5 Mo sur ton disque. Ils sont gardés pour que les anciens matchs soient relus quand Shōjin s'améliore. La désinstallation demande s'il faut les supprimer.
-- Si une analyse te paraît fausse, clique sur « Ce n'est pas ce qui s'est passé » juste en dessous. Si quelque chose ne marche pas, « Télécharger le fichier de diagnostic » en bas de chaque page crée un fichier sans aucun pseudo, à déposer sur le [Discord de Shōjin](https://discord.gg/dGdggW74YZ).
+- Si une analyse te paraît fausse, clique sur « Ce n'est pas ce qui s'est passé » juste en dessous. Si quelque chose ne marche pas, « Télécharger le fichier de diagnostic » dans Réglages (l'engrenage en haut à droite) crée un fichier sans aucun pseudo, à déposer sur le [Discord de Shōjin](https://discord.gg/dGdggW74YZ).
 
 ## Ce qui sort de ton PC
 
