@@ -12,8 +12,8 @@ Shōjin is a beta. Its numbers may contain errors, and I want to know when one l
 
 - It reads Street Fighter 6's memory from a separate program, read-only, while you play ranked, casual or in the Battle Hub.
 - After each set, it tells you where your HP went, cause by cause, compared with your usual on the same character.
-- After a session, it only names a cause if it really stands out from your usual. Otherwise it says so.
-- It sorts your okizeme, your wake-ups and your punishes, with examples you can find again in the match.
+- After a session, it says what cost you the most, then what was out of the ordinary for you. If nothing was, it says so.
+- It shows, cause by cause, the HP you lose and the HP you deal, your wake-ups and your punishes, with examples you can find again in the match.
 - It keeps your notes per matchup and shows them to you during the set.
 
 ![A session at a glance: the biggest loss of HP, sets, matches, MR and rounds](img/session.webp)
@@ -36,7 +36,7 @@ The installer shows this warning in full, and Shōjin asks you to accept it agai
 1. Download `Shojin-Setup-<version>.exe` from the [latest release](https://github.com/getshojin/shojin/releases/latest).
 2. Your browser may say the file is not commonly downloaded: keep it. Windows then shows "Windows protected your PC": click "More info", then "Run anyway". The installer is not signed yet, which is why Windows asks.
 3. Read the warning about the risk to your account, then accept it. Shōjin asks again the first time it opens, and you type YES.
-4. Type your CFN name exactly as it is in the game. You can change it later at the bottom of any page.
+4. Type your CFN name exactly as it is in the game. You can change it later in Settings, the gear at the top right.
 5. Open Shōjin before you play. It never starts with Windows. Then play as usual.
 
 After that, Shōjin updates itself when you open it.
@@ -48,7 +48,7 @@ After that, Shōjin updates itself when you open it.
 - There is no verdict at first. Shōjin learns your usual with a character over your first 40 matches, and until then it shows what cost you the most without judging it.
 - After a game update, do ten seconds of training before your first match and Shōjin finds its bearings on its own. Punishes stay hidden for the matches played on the new version until Shōjin itself is updated.
 - Matches take about 5 MB each on your disk. They are kept so that old matches can be read again when Shōjin improves. Uninstalling asks whether to delete them.
-- If an analysis looks wrong, click "That's not what happened" under it. If something does not work, "Download the diagnostic file" at the bottom of any page writes a file with no player name in it, which you can post on the [Shōjin Discord](https://discord.gg/dGdggW74YZ).
+- If an analysis looks wrong, click "That's not what happened" under it. If something does not work, "Download the diagnostic file" in Settings (the gear at the top right) writes a file with no player name in it, which you can post on the [Shōjin Discord](https://discord.gg/dGdggW74YZ).
 
 ## What leaves your PC
 
