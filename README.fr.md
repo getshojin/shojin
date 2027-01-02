@@ -1,6 +1,6 @@
 # Shōjin
 
-Shōjin (精進) est une appli de coaching gratuite pour Street Fighter 6 sur PC. Elle lit tes matchs pendant que tu joues et te dit, après chaque set, où sont partis tes PV.
+Shōjin (精進) est une appli gratuite d'analyse de matchs pour Street Fighter 6 sur PC. Elle lit tes matchs pendant que tu joues et te dit, après chaque set, où sont partis tes PV.
 
 **[Télécharger la dernière version pour Windows](https://github.com/getshojin/shojin/releases/latest)** · [English](README.md)
 
@@ -34,7 +34,7 @@ L'installeur montre cet avertissement en entier, et Shōjin te redemande de l'ac
 ## Installer
 
 1. Télécharge `Shojin-Setup-<version>.exe` depuis la [dernière version](https://github.com/getshojin/shojin/releases/latest).
-2. Ton navigateur peut dire que le fichier n'est pas souvent téléchargé : garde-le. Windows affiche ensuite « Windows a protégé votre ordinateur » : clique sur « Informations complémentaires », puis sur « Exécuter quand même ». L'installeur n'est pas encore signé, c'est pour ça que Windows demande.
+2. Ton navigateur peut dire que le fichier n'est pas souvent téléchargé : garde-le. Windows affiche ensuite « Windows a protégé votre ordinateur » : clique sur « Informations complémentaires », puis sur « Exécuter quand même ». L'installeur n'est pas encore signé, c'est pour ça que Windows demande. Si Windows 11 dit que le Contrôle intelligent des applications (Smart App Control) l'a bloqué, il n'y a pas de « Exécuter quand même » : cette protection refuse les applis non signées qu'elle ne connaît pas encore, sans exception possible pour une seule. Elle ne se coupe que pour tout le PC (Sécurité Windows, Contrôle des applications et du navigateur), et Shōjin ne te demande pas de le faire.
 3. Lis l'avertissement sur le risque pour ton compte, puis accepte-le. Shōjin le redemande à sa première ouverture, et tu tapes OUI.
 4. Tape ton pseudo CFN exactement comme dans le jeu. Tu pourras le changer plus tard dans Réglages, l'engrenage en haut à droite.
 5. Ouvre Shōjin avant de jouer. Il ne se lance jamais avec Windows. Ensuite, joue comme d'habitude.
@@ -44,7 +44,7 @@ Après ça, Shōjin se met à jour tout seul quand tu l'ouvres.
 ## Bon à savoir
 
 - Seuls les matchs en ligne sont gardés : classé, casual, Battle Hub et salle privée. Le training, l'arcade et les combats contre l'ordi ne le sont pas.
-- Un set en cours ne montre que son score. Le reste apparaît environ une minute après la sortie du combat.
+- Un set en cours ne montre que son score. Le reste apparaît quelques secondes après le dernier match d'un set classé. En casual, au Battle Hub ou en salle privée, où rien ne dit qu'un set est fini, il apparaît environ une minute après la sortie du combat.
 - Il n'y a pas de verdict au début. Shōjin apprend ton habitude avec un personnage sur tes 40 premiers matchs, et en attendant il montre ce qui t'a coûté le plus, sans le juger.
 - Après une mise à jour du jeu, fais dix secondes de training avant ton premier match et Shōjin retrouve ses repères tout seul. Les punitions restent cachées pour les matchs joués sur la nouvelle version jusqu'à une mise à jour de Shōjin.
 - Un match prend environ 5 Mo sur ton disque. Ils sont gardés pour que les anciens matchs soient relus quand Shōjin s'améliore. La désinstallation demande s'il faut les supprimer.
@@ -52,7 +52,7 @@ Après ça, Shōjin se met à jour tout seul quand tu l'ouvres.
 
 ## Ce qui sort de ton PC
 
-Tes matchs et tout ce que Shōjin en retient restent sur ton PC. Shōjin ne se connecte que pour deux choses : télécharger ses propres mises à jour et, seulement si tu les actives, envoyer des statistiques d'usage (sa version, si la capture a marché, quelles pages tu ouvres, le personnage et la ligue que tu joues). Jamais ton pseudo CFN, jamais rien sur tes adversaires, jamais ce qui s'est passé dans un match. L'appli montre la liste exacte, et une copie de chaque ligne envoyée.
+Tes matchs et tout ce que Shōjin en retient restent sur ton PC. Shōjin ne se connecte que pour deux choses : télécharger ses propres mises à jour et, seulement si tu les actives, envoyer des statistiques d'usage. Elles contiennent les versions de Shōjin, de Windows et du jeu, le pays et la langue de tes réglages, si la capture a marché, ton nombre de matchs par tranche, quelles pages tu ouvres et quelques clics, le personnage et la ligue que tu joues, et les erreurs de Shōjin. Jamais ton pseudo CFN, jamais rien sur tes adversaires, jamais tes scores, ton MR ou tes notes. L'appli montre la liste exacte avant que tu les actives, et une copie de chaque ligne envoyée.
 
 ## Qui fait Shōjin
 
