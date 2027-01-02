@@ -1,6 +1,6 @@
 # Shōjin
 
-Shōjin (精進) is a free coaching app for Street Fighter 6 on PC. It reads your matches while you play and tells you, after each set, where your HP went.
+Shōjin (精進) is a free match analysis app for Street Fighter 6 on PC. It reads your matches while you play and tells you, after each set, where your HP went.
 
 **[Download the latest version for Windows](https://github.com/getshojin/shojin/releases/latest)** · [Français](README.fr.md)
 
@@ -34,7 +34,7 @@ The installer shows this warning in full, and Shōjin asks you to accept it agai
 ## Installing
 
 1. Download `Shojin-Setup-<version>.exe` from the [latest release](https://github.com/getshojin/shojin/releases/latest).
-2. Your browser may say the file is not commonly downloaded: keep it. Windows then shows "Windows protected your PC": click "More info", then "Run anyway". The installer is not signed yet, which is why Windows asks.
+2. Your browser may say the file is not commonly downloaded: keep it. Windows then shows "Windows protected your PC": click "More info", then "Run anyway". The installer is not signed yet, which is why Windows asks. If Windows 11 says that Smart App Control blocked it, there is no "Run anyway": it refuses unsigned apps it does not know yet, and has no exception for a single one. It can only be turned off for the whole PC (Windows Security, App & browser control), and Shōjin does not ask you to.
 3. Read the warning about the risk to your account, then accept it. Shōjin asks again the first time it opens, and you type YES.
 4. Type your CFN name exactly as it is in the game. You can change it later in Settings, the gear at the top right.
 5. Open Shōjin before you play. It never starts with Windows. Then play as usual.
@@ -44,7 +44,7 @@ After that, Shōjin updates itself when you open it.
 ## Good to know
 
 - Only online matches are kept: ranked, casual, Battle Hub and custom rooms. Training, arcade and fights against the CPU are not.
-- A set in progress only shows its score. The rest appears about a minute after you leave the fight.
+- A set in progress only shows its score. The rest appears a few seconds after the last match of a ranked set. In casual, in the Battle Hub or in a custom room, where nothing says a set is over, it appears about a minute after you leave the fight.
 - There is no verdict at first. Shōjin learns your usual with a character over your first 40 matches, and until then it shows what cost you the most without judging it.
 - After a game update, do ten seconds of training before your first match and Shōjin finds its bearings on its own. Punishes stay hidden for the matches played on the new version until Shōjin itself is updated.
 - Matches take about 5 MB each on your disk. They are kept so that old matches can be read again when Shōjin improves. Uninstalling asks whether to delete them.
@@ -52,7 +52,7 @@ After that, Shōjin updates itself when you open it.
 
 ## What leaves your PC
 
-Your matches and everything Shōjin records about them stay on your PC. Shōjin goes online for two things only: downloading its own updates and, only if you turn them on, sending usage statistics (its version, whether the capture worked, which pages you open, the character and league you play). Never your CFN name, never anything about your opponents, never what happened in a match. The app shows the exact list, and a copy of every line it has sent.
+Your matches and everything Shōjin records about them stay on your PC. Shōjin goes online for two things only: downloading its own updates and, only if you turn them on, sending usage statistics. They hold the versions of Shōjin, of Windows and of the game, the country and language of your settings, whether the capture worked, how many matches you have as a range, which pages you open and a few clicks, the character and league you play, and errors in Shōjin. Never your CFN name, never anything about your opponents, never your scores, your MR or your notes. The app shows the exact list before you turn them on, and a copy of every line it has sent.
 
 ## Who makes Shōjin
 
